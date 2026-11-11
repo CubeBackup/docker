@@ -1,4 +1,4 @@
-FROM debian:bullseye-slim
+FROM debian:stable-slim
 ARG version
 ENV CUBE_IN_DOCKER 1
 RUN set -ex \
